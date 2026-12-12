@@ -1,0 +1,31 @@
+RELIABLE ACCOUNTANCY - SITE UPDATE v2 (separate pages for every service)
+
+Upload ALL files in this folder to the root of your GitHub repository (replace what exists).
+Keep the "dari" folder as a folder.
+
+REAL PAGES (new):
+  services.html                      /services  (list of all services)
+  personal-tax-t1.html               /personal-tax-t1
+  accounting-and-bookkeeping.html    /accounting-and-bookkeeping
+  corporate-income-tax-t2.html       /corporate-income-tax-t2
+  hst-gst-filing.html                /hst-gst-filing
+  payroll.html                       /payroll
+  incorporate-your-business.html     /incorporate-your-business
+  dari/personal-tax-t1.html          /dari/personal-tax-t1
+
+REDIRECT PAGES (old addresses): about.html, our-services.html, contact-us.html,
+  accounting-and-bookeeping.html (misspelled on purpose)
+SEARCH FILES: 404.html, sitemap.xml (9 pages), robots.txt, build.py
+
+STILL TO DO - your homepage (index.html) is not in this zip:
+  Change the "Services" menu link and each service card on the homepage to point to
+  /services, /personal-tax-t1, /accounting-and-bookkeeping, /corporate-income-tax-t2,
+  /hst-gst-filing, /payroll, /incorporate-your-business.
+
+AFTER UPLOADING:
+  1. Open each address above on your phone.
+  2. Search Console > Sitemaps > submit https://reliableaccountancy.ca/sitemap.xml
+  3. URL Inspection > Request indexing for the new pages.
+
+BEFORE PUBLISHING: search every page for "CONFIRM" and settle those lines; have a native
+reader check the Dari page; check tax dates and rules on canada.ca.
